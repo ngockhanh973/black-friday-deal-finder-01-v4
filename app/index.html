@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Drop Ledger — Black Friday price drops, logged as they land</title>
+    <meta name="description" content="Eighty Black Friday deals, each logged as a price-drop event: sale price, usual price, what it cost last night, whether it moved this morning, the source and the receipt.">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="kicker">BLACK FRIDAY &middot; SAT 28 NOV 2026 &middot; CYBER MONDAY 30 NOV</p>
+      <h1><a href="#/">Drop Ledger</a> <span class="subtitle">&mdash; every price drop, logged</span></h1>
+      <p class="tagline">Eighty deals, each one a drop event: what it cost last night, what it costs now, whether it moved this morning, the source that showed it, and the receipt to prove it.</p>
+      <p class="ticker"><span id="checked-day">All prices checked 27 Nov 2026 evening, re-checked 28 Nov 2026</span> &middot; <span id="deal-count">80 of 80 deals</span> &middot; Prices in US dollars, before tax.</p>
+      <nav class="tabs" aria-label="Views">
+        <a class="tab active" data-view="grid" href="#/">Ledger</a>
+        <a class="tab" data-view="grid" href="#/?dropped=1">Dropped today</a>
+        <a class="tab" data-view="war" href="#/war">Price War</a>
+        <a class="tab" data-view="shame" href="#/shame">Hall of Shame</a>
+      </nav>
+    </header>
+    <section class="controls" aria-label="Search and filters">
+      <div class="control-row">
+        <label class="search-wrap">Search deals
+          <input id="search" type="search" autocomplete="off" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;TV&rdquo;, &ldquo;Dyson&rdquo;&hellip;">
+        </label>
+        <label>Store
+          <select id="store-filter"></select>
+        </label>
+        <label>Discount
+          <select id="discount-filter">
+            <option value="0">Any discount</option>
+            <option value="30">30% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort-select"></select>
+        </label>
+        <button id="clear-filters" type="button">Clear filters</button>
+      </div>
+      <div class="chips missions" id="mission-chips" role="group" aria-label="Missions"></div>
+      <div id="category-chips" class="chips" role="group" aria-label="Category"></div>
+    </section>
+    <main id="app"></main>
+    <footer>
+      <p>Thirty deals were first logged on the morning of 28 Nov 2026; eighteen carried deals were re-checked live that morning; the other thirty-two carry their 27 Nov 23:20 check. One carried price fell overnight — Galaxy S26 Ultra, $1,049 &rarr; $949.99. Discounts are computed from the two prices shown. Prices move during Black Friday — confirm at checkout.</p>
+      <p>Drop Ledger is an independent finder. Store names belong to their owners; links go to the store's own search page for the product.</p>
+    </footer>
+  </body>
+</html>
